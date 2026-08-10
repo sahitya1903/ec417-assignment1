@@ -226,8 +226,7 @@ __marimo__/
 EC417_A1_*.zip
 *.zip
 
-# Generated PDF report (compile locally; do not commit binaries)
-report/*.pdf
+
 
 # Windows system files
 Thumbs.db
