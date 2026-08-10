@@ -214,5 +214,42 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+
 # Streamlit
 .streamlit/secrets.toml
+
+# =============================================================
+# EC-417 Assignment 1 – project-specific rules
+# =============================================================
+
+# Submission archive (do not commit the zip itself)
+EC417_A1_*.zip
+*.zip
+
+# Generated PDF report (compile locally; do not commit binaries)
+report/*.pdf
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code workspace settings (use global gitignore for IDE files)
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter / IPython artefacts (figures/ is intentionally tracked)
+.ipynb_checkpoints/
+*.ipynb
+
+# Data cache from sklearn (datasets downloaded to ~/scikit_learn_data by default;
+# if you override the data_home to a local path, ignore it here)
+data/
+
+# Profiling outputs
+*.prof
